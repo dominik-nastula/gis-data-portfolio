@@ -30,3 +30,10 @@ Analiza sieciowa na danych drogowych OpenStreetMap dla Krakowa (układ EPSG:2180
 Połączenie danych demograficznych z Banku Danych Lokalnych (GUS) z granicami administracyjnymi z Państwowego Rejestru Granic (PRG). Na planszy zestawiłem podział Polski na województwa, powiaty i gminy, a następnie na przykładzie woj. mazowieckiego przetestowałem 5 metod podziału klasowego (kwantyle, równe przedziały, interwał geometryczny, podział naturalny, odchylenie standardowe) oraz różną liczbę przedziałów, wybierając najbardziej czytelny wariant (5 klas, metoda kwantyli).
 
 ![Kartogram gęstości zaludnienia](kartogram-gestosc-zaludnienia.png)
+
+---
+
+**Wybrane kursy i certyfikaty**
+* **Esri:** Python Scripting for Geoprocessing Workflows, Spatial Data Science: The New Frontier in Analytics, Going Places with Spatial Analysis
+* **Google:** Google Analytics 4 (GA4), Google Ads (Search / Display)
+* **Język angielski:** poziom B2
