@@ -34,6 +34,6 @@ Połączenie danych demograficznych z Banku Danych Lokalnych (GUS) z granicami a
 ---
 
 **Wybrane kursy i certyfikaty**
-* **Esri:** Python Scripting for Geoprocessing Workflows, Spatial Data Science: The New Frontier in Analytics, Going Places with Spatial Analysis
+* **Esri:** Python Scripting for Geoprocessing Workflows (Esri, 2026), Python for Everyone (Esri, 2026), Introduction to Coordinate Systems (Esri, 2026)
 * **Google:** Google Analytics 4 (GA4), Google Ads (Search / Display)
 * **Język angielski:** poziom B2
