@@ -11,7 +11,7 @@ Moje projekty z zakresu GIS (QGIS, ArcGIS), pracy z danymi satelitarnymi, analiz
 
 **1. Analiza terenu pod inwestycję i badanie widoczności (Gmina Niepołomice)**
 
-Porównanie dwóch propozycji lokalizacji strefy inwestycyjnej w okolicach Woli Batorskiej i Zabierzowa Bocheńskiego. Sprawdziłem pokrycie terenu na podstawie danych satelitarnych (Sentinel-2 / SPOT) oraz wykonałem analizę widoczności (*Viewshed*) na Numerycznym Modelu Pokrycia Terenu (NMPT 3 m), żeby ocenić, w którym wariancie inwestycja będzie mniej widoczna z okolicznej zabudowy. Układ współrzędnych: EPSG:2180.
+Porównanie dwóch propozycji lokalizacji strefy inwestycyjnej w okolicach Woli Batorskiej i Zabierzowa Bocheńskiego. Sprawdziłem pokrycie terenu na podstawie danych satelitarnych oraz wykonałem analizę widoczności na Numerycznym Modelu Pokrycia Terenu, żeby ocenić, w którym wariancie inwestycja będzie mniej widoczna z okolicznej zabudowy. Układ współrzędnych: EPSG:2180.
 
 ![Analiza terenu inwestycyjnego Niepołomice](niepolomice-investment.png)
 
@@ -19,7 +19,7 @@ Porównanie dwóch propozycji lokalizacji strefy inwestycyjnej w okolicach Woli 
 
 **2. Wyznaczanie najszybszej trasy dojazdu do SOR (Kraków)**
 
-Analiza sieciowa na danych drogowych OpenStreetMap dla Krakowa (układ EPSG:2180). Celem było znalezienie najszybszej trasy przejazdu karetki z miejsca wypadku na Borku Fałęckim do najbliższego Szpitalnego Oddziału Ratunkowego z uwzględnieniem prędkości i oporu na poszczególnych klasach dróg (narzędzia `r.cost` i `r.drain` w GRASS GIS).
+Analiza sieciowa na danych drogowych OpenStreetMap dla Krakowa (układ EPSG:2180). Celem było znalezienie najszybszej trasy przejazdu karetki z miejsca wypadku na Borku Fałęckim do najbliższego Szpitalnego Oddziału Ratunkowego z uwzględnieniem prędkości i oporu na poszczególnych klasach dróg.
 
 ![Optymalizacja trasy do SOR w Krakowie](sor-routing-krakow.png)
 
